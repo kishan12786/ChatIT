@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "457739015737",
+    "project_id": "chatit-6db31",
+    "storage_bucket": "chatit-6db31.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:457739015737:android:aa8fd0a49035b64ca5dfe8",
+        "android_client_info": {
+          "package_name": "com.example.chatit"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDzXwOHAyBy60sLNaYNWdP6Q0hDmg2J1Jg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
